@@ -1,0 +1,39 @@
+ Name
+‎Muhammad Haruna Muhammad 
+‎
+‎Course
+‎Introduction to Cyber Security
+‎
+‎Introduction
+‎Cybersecurity is the practice of protecting computer systems, networks, and data from digital attacks. These attacks are usually aimed at stealing sensitive information, disrupting services, or gaining unauthorized access.
+‎
+‎My report examines a recent cybersecurity breach, the causes, and the impact. It also includes a simulation of identifying phishing emailusing free online tool.
+‎
+‎
+‎
+‎Recent Cybersecurity Breaches
+‎
+‎Ticketmaster Data Breach (2024)
+‎
+‎Cause:
+‎The breach occurred due to unauthorized access to a third-party cloud database that stored customer information.
+‎
+‎Impact:
+‎Personal data of millions of customers was exposed.
+‎Customers became vulnerable. 
+
+ ‎2) Phishing Email Identification Simulation
+‎
+‎Phishing is a type of cyber attack where attackers send fake emails pretending to be legitimate organizations to trick users into revealing sensitive information such as passwords or bank details.
+‎
+‎Tool Used
+‎Google Phishing Quiz
+‎
+‎Observations from the Simulation
+‎
+‎During the phishing simulation, several signs helped identify phishing emails:
+‎
+‎1. Suspicious Email Address
+‎
+‎Example:
+‎support@paypa1.com instead of support@paypal.com
